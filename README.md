@@ -1,0 +1,1 @@
+In this project, we will analyze supply chain performance using data, and identify opportunities to improve efficiency, reduce costs, and enhance decision-making. To do this, I used Microsoft Power BI to create an interactive dashboard based on supply chain data including sales, inventory, suppliers, logistics, and product quality.
